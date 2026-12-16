@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="title desc">
+  <title id="title">九命 · 方寸星海</title>
+  <desc id="desc">九重星弧围绕麦穗与立方体，双层立方体中心悬着星光，竖剑贯穿法阵中轴。</desc>
+  <style>
+    svg { color: #141414 }
+    @media (prefers-color-scheme: dark) { svg { color: #FFFFFF } }
+    .small { display: none }
+    @media (max-width: 100px) {
+      .fine { display: none }
+      .small { display: inline }
+      .rim { stroke-width: 4 }
+      #triad { stroke-width: 3 }
+    }
+  </style>
+  <defs>
+    <path id="star" d="M0-10 2-2 9 0 2 2 0 10-2 2-9 0-2-2Z"/>
+    <g id="pair">
+      <path d="M0 0Q-15-7-13-25Q-1-17 0 0M2-5Q2-20 15-29Q16-14 2-5"/>
+    </g>
+    <g id="wheat">
+      <path d="M184 333Q76 300 80 182" fill="none" stroke="#C5A572" stroke-width="2.6"/>
+      <use href="#pair" transform="translate(159 323) rotate(-60)"/>
+      <use href="#pair" transform="translate(136 309) rotate(-51)"/>
+      <use href="#pair" transform="translate(116 291) rotate(-40)"/>
+      <use href="#pair" transform="translate(100 269) rotate(-29)"/>
+      <use href="#pair" transform="translate(89 245) rotate(-18)"/>
+      <use href="#pair" transform="translate(82 219) rotate(-7)"/>
+      <path d="M80 193Q70 177 82 155Q90 176 80 193"/>
+    </g>
+    <g id="node">
+      <circle cx="200" cy="40" r="9" fill="none" stroke="#C5A572" stroke-width="1.6"/>
+      <path fill="currentColor" d="M200 33 204 40 200 47 196 40Z"/>
+      <path fill="#C5A572" d="M200 6 202 23 211 17Q200 42 189 17L198 23Z"/>
+    </g>
+    <mask id="clearance" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="400">
+      <rect width="400" height="400" fill="white"/>
+      <path stroke="black" stroke-width="39" fill="none" d="M192 332Q76 300 80 173M208 332Q324 300 320 173"/>
+      <path d="M186 0H214V350L206 396H194L186 350ZM119 63 200 70 281 63 249 92H151Z"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(0 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(40 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(80 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(120 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(160 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(200 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(240 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(280 200 200)"/>
+      <circle cx="200" cy="40" r="11" transform="rotate(320 200 200)"/>
+    </mask>
+    <path id="triad" d="M200 40 338.56 280H61.44Z"/>
+    <!-- Each arc spans the space between two stations -->
+    <g id="arc" fill="#C5A572">
+      <path fill="none" stroke="#C5A572" stroke-width="1.25" d="M-47 0Q0-48 47 0M-47 0Q0 22 47 0" transform="translate(200 42)"/>
+      <use href="#star" transform="translate(200 35) scale(.85 1.12)"/>
+      <circle cx="181" cy="38" r="2"/><circle cx="219" cy="38" r="2"/>
+      <path d="M197 14 200 7 203 14 200 18Z"/>
+    </g>
+  </defs>
+  <!-- Three interwoven triangles, nine stations -->
+  <g mask="url(#clearance)" fill="none" stroke="#C5A572">
+    <circle class='small' cx='200' cy='200' r='160' stroke-width='4'/>
+    <circle class='fine' cx='200' cy='200' r='177' stroke-width="1" stroke-dasharray="1.5 5.365"/>
+    <use class="fine" href="#arc" transform="rotate(20 200 200)"/>
+    <use class="fine" href="#arc" transform="rotate(60 200 200)"/>
+    <use class="fine" href="#arc" transform="rotate(100 200 200)"/>
+    <use class="fine" href="#arc" transform="rotate(140 200 200)"/>
+    <path d="M149 358Q168 377 189 381M251 358Q232 377 211 381" stroke-width="1.4"/>
+    <use class="fine" href="#arc" transform="rotate(220 200 200)"/>
+    <use class="fine" href="#arc" transform="rotate(260 200 200)"/>
+    <use class="fine" href="#arc" transform="rotate(300 200 200)"/>
+    <use class="fine" href="#arc" transform="rotate(340 200 200)"/>
+    <circle cx="200" cy="200" class="rim" r="144" stroke-width="2"/>
+    <g stroke-width="1.65">
+      <use href="#triad"/><use href="#triad" transform="rotate(40 200 200)"/><use href="#triad" transform="rotate(80 200 200)"/>
+    </g>
+    <circle class="fine" cx="200" cy="200" r="93" stroke-width="1.8"/>
+    <circle class="fine" cx="200" cy="200" r="84" stroke-dasharray="2 5.33" stroke-width="3"/>
+  </g>
+  <use href="#node" transform="rotate(40 200 200)"/>
+  <use href="#node" transform="rotate(80 200 200)"/>
+  <use href="#node" transform="rotate(120 200 200)"/>
+  <use href="#node" transform="rotate(160 200 200)"/>
+  <use href="#node" transform="rotate(200 200 200)"/>
+  <use href="#node" transform="rotate(240 200 200)"/>
+  <use href="#node" transform="rotate(280 200 200)"/>
+  <use href="#node" transform="rotate(320 200 200)"/>
+  <g fill="#C5A572">
+    <use href="#wheat"/><use href="#wheat" transform="translate(400 0) scale(-1 1)"/>
+
+  </g>
+  <!-- Central axis -->
+  <g fill="currentColor">
+    <path d="M200 5 210 23 204 34H196L190 23ZM195 36H205V70H195Z"/>
+    <path d="M124 68Q159 84 188 72L200 61 212 72Q241 84 276 68Q246 93 216 85L200 103 184 85Q154 93 124 68Z"/>
+    <path d="M189 95 200 107 211 95 209 119 200 114 191 119ZM189 279 200 286 211 279 208 353 200 396 192 353Z"/>
+  </g>
+  <path fill="#C5A572" d="M200 14 205 23 200 30 195 23ZM200 67 212 80 200 96 188 80ZM200 291 206 302 200 373 194 302Z"/>
+  <path stroke="#C5A572" stroke-width="2" fill="none" d="M194 39H206M195 43 205 49M195 51 205 57M194 61H206M109 71Q125 64 146 76Q163 83 185 79M291 71Q275 64 254 76Q237 83 215 79"/>
+  <path fill="currentColor" d="M200 73 206 80 200 90 194 80ZM200 298 203 304 200 346 197 304Z"/>
+  <!-- A transparent cube suspended within a second cube -->
+  <g stroke-linejoin="round" fill="none">
+    <path stroke="currentColor" stroke-width="5" d="M200 126 264 163V237L200 274 136 237V163Z"/>
+    <path stroke="#C5A572" stroke-width="1.8" d="M200 127V161M137 236 166 220M263 236 234 220"/>
+    <path stroke="currentColor" stroke-width="4.5" d="M136 163 166 180M264 163 234 180M200 274V240"/>
+    <path class="fine" stroke="#C5A572" stroke-width="2.2" d="M156 164 190 144M210 144 244 164M146 181V219M254 181V219M154 236 189 256M246 236 211 256"/>
+    <path fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="3.6" d="M200 160 235 180V220L200 240 165 220V180Z"/>
+    <path stroke="#C5A572" stroke-width="2" d="M165 180 187 193M235 180 213 193M200 240V215"/>
+  </g>
+  <use href="#star" fill="#C5A572" transform="translate(200 200) scale(1.5 1.9)"/>
+</svg>
