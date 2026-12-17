@@ -21,6 +21,15 @@
 
 [徽记「方寸星海」](assets/emblem-v0.1.3.svg)　·　[开发记录](CHANGELOG.md)
 
+**002　折叠空间**<br>
+<em>Foldspace</em>
+
+我想给壁纸腾点地方，又想随手打开常用软件。于是，我和 GPT 做了一款 Windows 桌面侧栏。
+
+我最喜欢「星轨」布局。把鼠标停在内圈的「游戏」上，外圈就会展开，露出一个个熟悉的图标。
+
+[项目主页](https://github.com/rinkyuumei-arch/Foldspace)　·　[下载 Windows 体验版](https://github.com/rinkyuumei-arch/Foldspace/releases/tag/v0.14.0-beta.1)
+
 ### 03 / Experiments　实验
 
 **星轨，还是星环？**　<sub>对话节选</sub>
@@ -46,6 +55,10 @@
 **2026.12.16　给想法留一片星空**
 
 实验第一天，我们把「方寸星海」刻上书门。那些还没动手做的想法，也各自分到了一颗星。
+
+**2026.12.17　星轨落在了桌面上**
+
+Foldspace 首次公开发布。昨天，星轨还画在书门上。今天，拨一下滚轮，图标就沿着它转了起来。
 
 <p align="center"><sub>Kyuumei　·　GPT</sub></p>
 
